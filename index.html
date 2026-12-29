@@ -376,9 +376,7 @@
       setSaveState("클라우드 동기화됨");
     } catch (e) {
       setSaveState("동기화 오류", "#B91C1C");
-      alert("일정을 불러오지 못했어요.
-" + e.message + "
-Supabase 테이블과 RLS 정책을 확인해 주세요.");
+      alert("일정을 불러오지 못했어요.\n" + e.message + "\nSupabase 테이블과 RLS 정책을 확인해 주세요.");
     }
   }
   async function updateItem(id, field, value, rerender=false) {
